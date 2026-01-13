@@ -1,9 +1,9 @@
-import 'tldraw/tldraw.css'
+import '@tldraw/tldraw/tldraw.css'
 import '@/styles/Whiteboard.css'
 
 import randomColor from 'randomcolor'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { createTLStore, defaultShapeUtils, Tldraw } from 'tldraw'
+import { createTLStore, defaultShapeUtils, Tldraw } from '@tldraw/tldraw'
 import { names, uniqueNamesGenerator } from 'unique-names-generator'
 import { WebsocketProvider } from 'y-websocket'
 import * as Y from 'yjs'
